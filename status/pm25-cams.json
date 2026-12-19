@@ -1,0 +1,27 @@
+{
+ "schema": 1,
+ "product": "pm25-cams",
+ "title": "CAMS global PM2.5 forecast",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T12:50:40Z",
+ "updated": "2026-12-19T12:50:40Z",
+ "hour": "2026-12-19T13:00:00Z",
+ "modelRun": "2026-12-19T00:00:00Z",
+ "source": "CAMS global atmospheric composition forecast (ECMWF)",
+ "hours": [
+  "2026-12-19T13:00:00Z"
+ ],
+ "files": {
+  "pm25-cams.json": {
+   "bytes": 1779243,
+   "sha256": "24de82320969a3971906339eba180ef88ec2bb018d2c8428272c49a15b493774"
+  },
+  "pm25-cams.v20261219T1200Z.json": {
+   "bytes": 1763798
+  },
+  "pm25-cams.v20261219T1300Z.json": {
+   "bytes": 1764328
+  }
+ }
+}
