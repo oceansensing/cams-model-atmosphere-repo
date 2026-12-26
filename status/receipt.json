@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T11:51:52Z",
+ "mode": "full",
+ "fates": {
+  "pm25-cams": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

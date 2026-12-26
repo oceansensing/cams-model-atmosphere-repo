@@ -1,0 +1,38 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T11:51:52Z",
+ "mode": "full",
+ "run": {
+  "id": "51943508603",
+  "url": "https://github.com/oceansensing/cams-model-atmosphere-repo/actions/runs/51943508603"
+ },
+ "schedule": {
+  "crons": [
+   "47 * * * *"
+  ],
+  "longestGapHours": 1.0
+ },
+ "products": {
+  "pm25-cams": {
+   "title": "CAMS global PM2.5 forecast",
+   "roots": [
+    "pm25-cams.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T11:51:52Z",
+   "updated": "2026-12-26T11:51:52Z",
+   "hour": "2026-12-26T12:00:00Z",
+   "modelRun": "2026-12-26T00:00:00Z",
+   "source": "CAMS global atmospheric composition forecast (ECMWF)",
+   "hours": [
+    "2026-12-26T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.14,
+   "nearestOffsetHours": -0.14
+  }
+ }
+}
